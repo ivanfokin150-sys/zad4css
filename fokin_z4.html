@@ -5,15 +5,66 @@
              <meta charset="utf-8"> 
              <title>Fokin Z4_html</title> 
      </head> 
-    <body> 
-   <table border="1" cellpaddng="10" cellspacing="0">
-     <tr>
-      <th colspan="2" height="50"> <font size="5">Zewnętrznyarkusz stylów.</th></font>
-     <tr>
-     <br>
-      <th colspan="2" height="50"> <font size="5">Styl lokalny inaczej: (styl wpisany, liniowy, linijkowy, w linii)  czyli dopisanie arkusza do wybranego bloku treści strony.</th></font>
-     </tr>
-     <br>
+    <body>
+    <h1>1.<u>Zewnętrz arkusz stylów</u></h1>
+    <table border="1" cellpaddng="10" cellspacing="0">
+    <tr>
+        <td width="650">
+            &lt;head&gt;<br>
+                        (...)<br>
+                        &lt;link rel="Stylesheet" type="text/css" /&gt;<br>
+                        (...)<br>
+            &lt;/head&gt;
+        </td>
+    </tr>
+</table>
+     <h1>2. Styl <u>lokalny</u> inaczej: (styl wpisany, liniowy, linijkowy, w linii) czyli
+dopisanie arkusza do wybranego bloku treści strony.</h1>
+         <table border="1" cellpaddng="10" cellspacing="0">
+        <tr>
+            <td width="650">
+                &lt;selektor style="cecha1: wartość1;"&gt; cecha2: wartość2..."&gt;...&lt;/selektor&gt;<br>
+            </td>
+        </tr>
+    </table>
+     <h1>3. <u>Wewnętrzny</u> arkusz stylów.</h1>
+     <table border="1" cellpaddng="10" cellspacing="0">
+        <tr>
+            <td width="650">
+                &lt;head&gt;<br>
+                (...)<br>
+                &lt;style type="text/css"&gt;<br>
+                selektor1 &lbrace; cecha: wartość; cecha2: wartość2;... &rbrace;<br>
+                selektor2 &lbrace; cecha: wartość; cecha2: wartość2;... &rbrace;<br>
+                (...)<br>
+                &lt;/style&gt;<br>
+                (...)<br>
+                &lt;/head&gt;
+            </td>
+        </tr>
+    </table>
+     <h1>4. <u>Alternatywny</u> arkusz stylów.</h1>
+         <table border="1" cellpaddng="10" cellspacing="0">
+        <tr>
+            <td width="650">
+                &lt;head&gt;<br>
+                 &lt;link rel="Stylesheet" type="text/css" href="style.css" title="Nazwa domyślna" /&gt;
+                 &lt;link rel="Alternate stylesheet" type="text/css" href="style1.css" title="Nazwa 1" /&gt;
+                 &lt;link rel="Alternate stylesheet" type="text/css" href="style2.css" title="Nazwa 2" /&gt;
+                &lt;/head&gt;
+            </td>
+        </tr>
+    </table>
+     <h1>5. <u>Import</u> arkusza stylów</h1>
+         <table border="1" cellpaddng="10" cellspacing="0">
+        <tr>
+            <td width="650">
+                &lt;style type="text/css"&gt;
+                 @import url(adres zewnętrznego arkusza stylów);
+                 &lt;/style&gt;
+            </td>
+        </tr>
+    </table>
     </body> 
   </html>
 <!-- Fokin Z4_html --!>
